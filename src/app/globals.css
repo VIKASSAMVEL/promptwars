@@ -1,0 +1,70 @@
+:root {
+  --background: #050505;
+  --foreground: #f5f5f5;
+  --primary: #FF4500; /* Signal Neon Orange */
+  --primary-hover: #E03E00;
+  --secondary: #111111;
+  --accent: #FF4500;
+  --danger: #ef4444;
+  --border: #222222;
+  --glass: #0a0a0a;
+  --glass-border: #333333;
+  --radius: 0px; /* Brutalist sharp geometry */
+  --shadow: 4px 4px 0px 0px rgba(255, 69, 0, 0.2); /* Brutalist solid shadow */
+  --ring: #FF4500;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Brutalist Panel utilities */
+.glass {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow);
+}
+
+/* Accessible Focus Rings */
+*:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--secondary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}

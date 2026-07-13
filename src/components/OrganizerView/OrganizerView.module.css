@@ -1,0 +1,103 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 0;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 8px 8px 0px 0px rgba(255, 69, 0, 0.4);
+}
+
+.cardTitle {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+
+.cardValue {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.cardSubtext {
+  font-size: 0.8rem;
+  color: var(--accent);
+  margin-top: 0.5rem;
+}
+
+.dangerText {
+  color: var(--danger);
+}
+
+.mapContainer {
+  background: var(--glass);
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.aiSuggestion {
+  padding: 1.5rem;
+  background: var(--glass);
+  border: 1px solid var(--accent);
+  border-left: 6px solid var(--accent);
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.aiTitle {
+  color: var(--accent);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.aiBody {
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.actionButton {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--accent);
+  color: #000;
+  border-radius: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  width: fit-content;
+  border: 1px solid var(--accent);
+  transition: all 0.2s;
+  box-shadow: 4px 4px 0px 0px #000;
+}
+
+.actionButton:hover {
+  opacity: 0.9;
+}

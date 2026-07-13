@@ -1,0 +1,29 @@
+.container {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+  background: var(--border); /* Tension line gap color */
+  gap: 2px;
+}
+
+.mainContent {
+  background: var(--background);
+  padding: 3rem 4rem;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1rem;
+}
